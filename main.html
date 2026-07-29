@@ -330,7 +330,7 @@
                     calories += cStep; saveProgress(1, cStep); timeLeft--; updateDisplay();
                     if (timeLeft === 0) { clearInterval(timerInterval); finishWorkout(); }
                 }
-            }, 1000);
+            }, 2500);
         }
 
         function pauseTimer() { clearInterval(timerInterval); releaseWakeLock(); isPaused = true; toggleUI('paused'); updateDisplay(); }
